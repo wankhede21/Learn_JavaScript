@@ -19,3 +19,5 @@ let { name, salary } = employee;
 
 console.log("Name:", employee.name);
 console.log("Salary:", salary);
+
+
