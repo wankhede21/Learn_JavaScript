@@ -33,4 +33,3 @@ let result = numbers.map(function(num) {
 });
 
 console.log(result);
-
